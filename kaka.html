@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلاف فهد المفضي الحربي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        }
+        
+        .name-main {
+            font-size: 4.5rem;
+            line-height: 1.1;
+        }
+        
+        @media (min-width: 768px) {
+            .name-main {
+                font-size: 5.5rem;
+            }
+        }
+        
+        .tech-shape {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        
+        .tech-shape:hover {
+            transform: scale(1.3) rotate(15deg);
+            filter: brightness(1.3);
+        }
+        
+        .tech-shape:active {
+            transform: scale(0.9);
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-25px); }
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+    <!-- Hero Section -->
+    <section class="hero min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(at_center,#22d3ee22_0%,transparent_70%)]"></div>
+        
+        <div class="container mx-auto px-6 text-center z-10">
+            <div class="mb-6">
+                <div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-md px-6 py-3 rounded-3xl border border-white/20">
+                    <i class="fa-solid fa-crown text-yellow-400 text-2xl"></i>
+                    <span class="text-lg font-bold tracking-widest">مبتكر سعودي</span>
+                </div>
+            </div>
+            
+            <!-- الاسم الجديد -->
+            <h1 class="name-main font-black leading-tight mb-6 tracking-tighter text-white">
+                سلاف المفضي الحربي
+            </h1>
+            
+            <!-- أشكال تقنية متحركة بجانب الاسم -->
+            <div class="flex justify-center gap-8 md:gap-12 text-6xl mb-8">
+                <div onclick="animateShape(this)" class="tech-shape floating text-cyan-400">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <div onclick="animateShape(this)" class="tech-shape floating text-purple-400" style="animation-delay: 1.5s;">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div onclick="animateShape(this)" class="tech-shape floating text-amber-400" style="animation-delay: 0.8s;">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <div onclick="animateShape(this)" class="tech-shape floating text-emerald-400" style="animation-delay: 2.2s;">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+            </div>
+            
+            <div class="flex justify-center items-center gap-8 text-xl">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-calendar text-cyan-400"></i>
+                    <span>15 سنة</span>
+                </div>
+                <div class="h-8 w-px bg-white/30"></div>
+                <div class="text-cyan-300 font-medium">مبرمج • متخصص ذكاء اصطناعي</div>
+            </div>
+            
+            <div class="mt-16">
+                <a href="#achievements" 
+                   class="inline-flex items-center gap-3 bg-gradient-to-r from-cyan-400 to-purple-500 text-black font-bold text-xl px-10 py-6 rounded-2xl hover:scale-110 transition-all">
+                    <span>اكتشف إنجازاتي</span>
+                    <i class="fa-solid fa-arrow-down text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- باقي الصفحة كما هي (عني + مهارات + انجازات + ابتكارات + تواصل) -->
+    <section class="py-20 bg-slate-900">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-5xl font-bold text-center mb-12 section-title">عني</h2>
+            <div class="bg-slate-800/50 backdrop-blur-xl p-10 rounded-3xl border border-slate-700 text-xl leading-relaxed">
+                <p class="mb-6">
+                    طالب سعودي يبلغ من العمر 15 عاماً، شغوف بالبرمجة والذكاء الاصطناعي. 
+                    أسعى دائماً للابتكار وخدمة مجتمعي من خلال الحلول التقنية.
+                </p>
+                <p>
+                    أؤمن أن التكنولوجيا يمكن أن تحل الكثير من التحديات التي تواجه البشرية، 
+                    خاصة في مجال الصحة والأمن.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="py-20 bg-slate-950">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 section-title">مهاراتي</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="card bg-gradient-to-br from-blue-600 to-cyan-500 p-8 rounded-3xl text-center text-black">
+                    <i class="fa-solid fa-code text-6xl mb-6"></i>
+                    <h3 class="text-3xl font-bold">البرمجة</h3>
+                    <p class="mt-3 text-lg">HTML • CSS • JavaScript • Python</p>
+                </div>
+                <div class="card bg-gradient-to-br from-purple-600 to-pink-500 p-8 rounded-3xl text-center text-black">
+                    <i class="fa-solid fa-brain text-6xl mb-6"></i>
+                    <h3 class="text-3xl font-bold">الذكاء الاصطناعي</h3>
+                    <p class="mt-3 text-lg">Machine Learning • Neural Networks</p>
+                </div>
+                <div class="card bg-gradient-to-br from-amber-500 to-orange-500 p-8 rounded-3xl text-center text-black">
+                    <i class="fa-solid fa-lightbulb text-6xl mb-6"></i>
+                    <h3 class="text-3xl font-bold">الابتكار</h3>
+                    <p class="mt-3 text-lg">حلول تقنية إبداعية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="py-20 bg-slate-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 section-title">إنجازاتي</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="card p-8 rounded-3xl bg-slate-800 border border-cyan-500/30">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 bg-cyan-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-trophy text-3xl text-cyan-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">أولمبياد أذكى</h3>
+                            <p class="text-slate-300">تأهلت للمرحلة الثانية في أولمبياد أذكى</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-8 rounded-3xl bg-slate-800 border border-purple-500/30">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 bg-purple-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-chalkboard-teacher text-3xl text-purple-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">دورة تدريبية في الذكاء الاصطناعي</h3>
+                            <p class="text-slate-300">قمت بتدريب طلبة الثانوية في مجال الذكاء الاصطناعي</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-8 rounded-3xl bg-slate-800 border border-emerald-500/30">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 bg-emerald-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-users text-3xl text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">تلمذة موهبة</h3>
+                            <p class="text-slate-300">مشاركة في برنامج تلمذة الموهوبين</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-8 rounded-3xl bg-slate-800 border border-amber-500/30">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 bg-amber-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-flag text-3xl text-amber-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">تلمذة ككاست خاصة</h3>
+                            <p class="text-slate-300">تم توجيهي إلى تلمذة ككاست بشكل خاص لإتمام ابتكاراتي</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-8 rounded-3xl bg-slate-800 border border-violet-500/30">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 bg-violet-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-flag text-3xl text-violet-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">مسابقة إبداع</h3>
+                            <p class="text-slate-300">أخطط للمشاركة في مسابقة إبداع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovations -->
+    <section class="py-20 bg-slate-950">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 section-title">ابتكاراتي</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card bg-gradient-to-br from-red-900/50 to-rose-900/30 p-8 rounded-3xl border border-red-500/30">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                        <i class="fa-solid fa-heart-pulse text-red-400"></i>
+                        ابتكار صحي
+                    </h3>
+                    <p class="text-lg">نظام ذكي لمواجهة السرطانات باستخدام تقنيات الذكاء الاصطناعي</p>
+                </div>
+
+                <div class="card bg-gradient-to-br from-slate-800 to-slate-900 p-8 rounded-3xl border border-sky-500/30">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                        <i class="fa-solid fa-drone text-sky-400"></i>
+                        دفاع جوي
+                    </h3>
+                    <p class="text-lg">نظام ذكي للتصدي للمسيرات والطائرات بدون طيار</p>
+                </div>
+
+                <div class="card bg-gradient-to-br from-amber-900/50 to-yellow-900/30 p-8 rounded-3xl border border-yellow-500/30">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                        <i class="fa-solid fa-camera text-yellow-400"></i>
+                        التعرف على الوجوه
+                    </h3>
+                    <p class="text-lg">كاميرات ذكية تتعرف على الوجوه حتى بعد مرور 20 سنة</p>
+                </div>
+
+                <div class="card bg-gradient-to-br from-emerald-900/50 to-cyan-900/30 p-8 rounded-3xl border border-emerald-500/30">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-emerald-400"></i>
+                        الأمن السيبراني
+                    </h3>
+                    <p class="text-lg">حلول متقدمة لمواجهة ومنع الهجمات السيبرانية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-20 bg-slate-900">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <h2 class="text-5xl font-bold text-center mb-12 section-title">تواصل معي</h2>
+            <div class="bg-slate-800/70 rounded-3xl p-10 border border-slate-700">
+                <div class="space-y-8 text-xl">
+                    <div class="flex items-center gap-5">
+                        <i class="fa-solid fa-phone text-cyan-400 text-3xl w-12"></i>
+                        <div>
+                            <p class="text-slate-400 text-sm">رقم الجوال</p>
+                            <a href="tel:0558378805" class="hover:text-cyan-400">0558378805</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-5">
+                        <i class="fa-solid fa-envelope text-cyan-400 text-3xl w-12"></i>
+                        <div>
+                            <p class="text-slate-400 text-sm">البريد الإلكتروني</p>
+                            <a href="mailto:sllaffahad@gmail.com" class="hover:text-cyan-400">sllaffahad@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-5">
+                        <i class="fa-brands fa-x-twitter text-cyan-400 text-3xl w-12"></i>
+                        <div>
+                            <p class="text-slate-400 text-sm">تويتر</p>
+                            <a href="https://x.com/sllaffahad" target="_blank" class="hover:text-cyan-400">@sllaffahad</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-slate-400">© 2026 سلاف المفضي الحربي</p>
+        </div>
+    </footer>
+
+    <script>
+        function animateShape(element) {
+            element.style.transition = 'all 0.6s';
+            element.style.transform = 'scale(1.6) rotate(360deg)';
+            
+            setTimeout(() => {
+                element.style.transform = 'scale(1) rotate(0deg)';
+            }, 600);
+        }
+    </script>
+</body>
+</html>
